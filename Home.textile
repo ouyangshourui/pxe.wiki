@@ -1,8 +1,10 @@
-                                pxe 安装centos7.2 制作过程（hp x86 server）
-
-***
-
-
+pxe 安装centos7.2 制作过程（hp x86 server）
+ E编辑  收藏夹  Watching  S分享
+页面  网络科技大数据平台组
+跳到banner的尾部
+回到标题开始
+转至元数据结尾
+创建： 欧锐，最新修改： 5分钟以前 转至元数据起始
        本文档是为了使用pxe 在hp x86 server上面安装 centos7.2，hp server 需要uefi pxe安装方式，本文需要做作efi引导文件。下面是具体步骤：
 1、关闭selinux
 setenforce 0
