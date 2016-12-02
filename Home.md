@@ -2,6 +2,7 @@
 
        本文档是为了使用pxe 在hp x86 server上面安装 centos7.2，hp server 需要uefi pxe安装方式，本文需要做作efi引导文件。下面是具体步骤：
 ## 1、关闭selinux
+
 setenforce 0
 sed -i '/^SELINUX=/ s/=.*/=disabled/ ' /etc/selinux/config
 
@@ -12,6 +13,8 @@ yum install grub2-efi-modules tftp-server xinetd dhcp dhcp-devel dhcp-common htt
 sed -i '/disable/ s/yes/no/' /etc/xinetd.d/tftp
 
 ## 4. 配置DHCP
+
+``
 #
 # DHCP Server Configuration file.
 # see /usr/share/doc/dhcp*/dhcpd.conf.example## 
@@ -37,7 +40,7 @@ host 48{
 hardware ethernet 14:02:ec:73:fc:70; 
 fixed-address 10.214.128.48;
 }
- 
+``
 后续如果修改该文件，需要重启dhcp服务。
 ## 5. 挂载ISO
 mkdir -p /var/ftp/pub
