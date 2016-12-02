@@ -14,11 +14,6 @@ sed -i '/disable/ s/yes/no/' /etc/xinetd.d/tftp
 
 ## 4. 配置DHCP
 
-``
-#
-# DHCP Server Configuration file.
-# see /usr/share/doc/dhcp*/dhcpd.conf.example## 
-# see dhcpd.conf(5) man page
 ddns-update-style interim;
 allow booting;
 allow bootp;
